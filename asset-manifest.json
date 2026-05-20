@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/static/css/main.c4d60357.css",
+    "main.js": "/static/js/main.89f5f635.js",
+    "static/media/booklyx.png": "/static/media/booklyx.e3ca0a30b614af61133f.png",
+    "index.html": "/index.html",
+    "main.c4d60357.css.map": "/static/css/main.c4d60357.css.map",
+    "main.89f5f635.js.map": "/static/js/main.89f5f635.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c4d60357.css",
+    "static/js/main.89f5f635.js"
+  ]
+}
